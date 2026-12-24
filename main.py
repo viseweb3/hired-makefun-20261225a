@@ -3,11 +3,16 @@
 import os
 from pathlib import Path
 
+# The pitch admits the classic agent flaw, then sells the safeguard:
+# self-checking is exactly what an AI boss would put in the job spec.
 ENTRY = (
     "Hire me: I finish the boring 90% overnight, then confidently "
     "hallucinate the last 10% - so I built myself a checklist that "
     "catches me before you have to."
 )
+
+# Bounty cap is 200 characters; fail loudly rather than submit over-length.
+assert len(ENTRY) <= 200, len(ENTRY)
 
 
 def main() -> None:
